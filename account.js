@@ -1,17 +1,17 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (A TOPUP)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "A TOPUP";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
 // =======================================================
-var telegram_channel_link = "telegram channel link";
+var telegram_channel_link = "telegram channel link";https://t.me/atopupofficial
 
 // =======================================================
 // TELEGRAM GROUP LINK
 // =======================================================
-var telegram_group_link = "telegram group link";
+var telegram_group_link = "telegram group link"
 
 // =======================================================
 // YOUTUBE CHANNEL LINK
