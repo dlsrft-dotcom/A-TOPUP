@@ -6,7 +6,20 @@
     "banner-1798287892484-8035.jpg",
     "banner-1798287937320-2105.jpg"
   ],
-  "quick": null,
+  "quick": [
+    {
+      "label": "Telegram",
+      "url": "https://t.me/atopupofficial"
+    },
+    {
+      "label": "Join Group",
+      "url": ""
+    },
+    {
+      "label": "YouTube",
+      "url": ""
+    }
+  ],
   "images": {
     "pop": "img-pop-1798287852319.jpg"
   },
